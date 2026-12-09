@@ -8,6 +8,10 @@ A shareable [Claude Code](https://code.claude.com) setup for coding projects:
 - **Global rules**: a CLAUDE.md with default development rules.
 - **Permission rules**: deny and ask rules for secrets and destructive git commands.
 
+![Git workflow: from a new branch to a merge into main](docs/git-workflow.svg)
+
+The diagram shows the git workflow that the session skills follow. GitHub is on the left, your computer is on the right.
+
 The skills, output style and hook are a plugin. CLAUDE.md and permissions cannot ship in a plugin, so they are templates in `config/`.
 
 ## Install
@@ -83,6 +87,8 @@ claude plugin marketplace update dev-setup
 | `config/CLAUDE.md` | Global development rules (template) |
 | `config/settings.example.json` | Permission rules, output style, plugins |
 | `scripts/merge-settings.py` | Safe merge into `~/.claude/settings.json` |
+| `docs/git-workflow.svg` | The git workflow diagram |
+| `scripts/gen-git-workflow-svg.py` | Generates the diagram. Edit its step list, then run it. |
 | `docs/how-it-works.md` | How the layers, rules, skills and plugins fit together |
 | `docs/reply-style.md` | The STE rules and why they look like this |
 | `docs/enforcing-the-style.md` | Output style vs hooks vs CLAUDE.md |

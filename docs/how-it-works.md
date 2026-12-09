@@ -47,6 +47,10 @@ Limit: Read deny rules block the Read tool. They do not stop a shell command suc
 
 ## Skills (in the plugin)
 
+The two skills follow this git workflow:
+
+![Git workflow: from a new branch to a merge into main](git-workflow.svg)
+
 **`/start-coding-session`**
 1. Check the repo: `git status`, ask what to do with uncommitted changes, `git fetch`.
 2. Read `docs/roadmap.md` ("Now" section + phases) and only the relevant parts of `docs/known-issues.md`. Do not read the whole codebase.
