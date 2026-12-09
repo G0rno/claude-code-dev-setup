@@ -1,0 +1,16 @@
+{
+  "name": "dev-workflow",
+  "version": "1.0.0",
+  "description": "Start and wrap-up skills for coding sessions, the STE output style and its reminder hook.",
+  "author": {
+    "name": "G0rno",
+    "url": "https://github.com/G0rno"
+  },
+  "repository": "https://github.com/G0rno/claude-code-dev-setup",
+  "keywords": [
+    "workflow",
+    "git",
+    "output-style",
+    "simplified-technical-english"
+  ]
+}

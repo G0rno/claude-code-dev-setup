@@ -1,0 +1,14 @@
+{
+  "name": "dev-setup",
+  "owner": { "name": "G0rno" },
+  "metadata": {
+    "description": "A shareable Claude Code development setup: session skills, a Simplified Technical English reply style and a reminder hook."
+  },
+  "plugins": [
+    {
+      "name": "dev-workflow",
+      "source": "./plugins/dev-workflow",
+      "description": "Start and wrap-up skills for coding sessions, the STE output style and its reminder hook."
+    }
+  ]
+}
