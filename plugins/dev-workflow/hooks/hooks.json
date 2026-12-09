@@ -1,0 +1,15 @@
+{
+  "description": "Adds a one-line Simplified Technical English reminder to each user message.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/ste-reminder.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
